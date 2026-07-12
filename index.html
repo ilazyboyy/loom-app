@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loom — Can I afford this?</title>
+<meta name="description" content="Loom is a privacy-first iPhone finance app that answers one question: can I afford this? Everything on your device. No servers, no accounts, no tracking.">
+<style>
+  :root { --canvas:#FAF7F2; --ink:#211F1A; --ink2:#6F6A5F; --ink3:#A8A296;
+          --thread:#3E4A78; --sage:#5E7D66; --sagefill:#E9F0EA; }
+  * { margin:0; box-sizing:border-box; }
+  body { font-family:-apple-system,'Helvetica Neue',sans-serif; background:var(--canvas);
+         color:var(--ink); line-height:1.6; }
+  .wrap { max-width:640px; margin:0 auto; padding:64px 24px; }
+  .mark { display:block; margin:0 auto 32px; }
+  h1 { font-family:Georgia,'Times New Roman',serif; font-size:44px; font-weight:600;
+       text-align:center; line-height:1.15; }
+  .sub { text-align:center; color:var(--ink2); font-size:19px; margin:16px 0 48px; }
+  .num { font-family:Georgia,serif; font-size:56px; color:var(--sage); text-align:center;
+         font-weight:600; }
+  .numcap { text-align:center; color:var(--ink3); font-size:13px; letter-spacing:.08em;
+            text-transform:uppercase; }
+  .anchor { text-align:center; color:var(--ink2); margin-bottom:56px; }
+  .card { background:#fff; border-radius:20px; padding:24px 28px; margin:16px 0;
+          box-shadow:0 2px 12px rgba(0,0,0,.06); }
+  .card h2 { font-size:17px; margin-bottom:6px; }
+  .card p { color:var(--ink2); font-size:15px; }
+  .foot { text-align:center; color:var(--ink3); font-size:14px; margin-top:56px; }
+  .foot a { color:var(--thread); }
+  .badge { display:inline-block; background:var(--sagefill); color:var(--sage);
+           border-radius:999px; padding:4px 14px; font-size:13px; margin:0 auto 24px;
+           font-weight:500; }
+  .center { text-align:center; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <svg class="mark" width="72" height="72" viewBox="0 0 100 100" fill="none" aria-label="Loom">
+    <path d="M 60.5 38 A 26 26 0 1 0 60.5 62" stroke="#211F1A" stroke-width="7" stroke-linecap="round"/>
+    <path d="M 39.5 62 A 26 26 0 1 0 39.5 38" stroke="#211F1A" stroke-width="7" stroke-linecap="round"/>
+  </svg>
+
+  <h1>Can I afford this?</h1>
+  <p class="sub">Loom is the calm, private answer. An iPhone app that understands your
+  money — entirely on your phone.</p>
+
+  <p class="numcap">Safe to spend</p>
+  <p class="num">£412</p>
+  <p class="anchor">until payday, 25&nbsp;July</p>
+
+  <div class="center"><span class="badge">No servers · No accounts · No tracking</span></div>
+
+  <div class="card">
+    <h2>Your money never leaves your hands</h2>
+    <p>Loom has no backend and no sign-up. Every figure is computed on your device and
+    stored encrypted. Not even we can see your finances — there is nothing for us to see.</p>
+  </div>
+  <div class="card">
+    <h2>A deterministic engine, not a guess</h2>
+    <p>Safe-to-spend, bill detection and cash-flow forecasts come from an exact,
+    auditable calculation. Any number can be inspected down to its working.</p>
+  </div>
+  <div class="card">
+    <h2>Connected through Apple Wallet</h2>
+    <p>Loom reads the bank accounts you connect in Apple Wallet — with your explicit
+    permission, on-device, through Apple's FinanceKit. Read-only, revocable, private.</p>
+  </div>
+  <div class="card">
+    <h2>Intelligence that explains, never invents</h2>
+    <p>On-device Apple Intelligence phrases what the engine computed. It cannot make up
+    a number — outputs citing figures the engine didn't produce are discarded.</p>
+  </div>
+
+  <p class="foot">
+    <a href="https://ilazyboyy.github.io/loom-privacy/">Privacy Policy</a> ·
+    <a href="mailto:mileshinsley@icloud.com">Contact</a><br>
+    © 2026 Miles Hinsley. Loom is in private development.
+  </p>
+</div>
+</body>
+</html>
